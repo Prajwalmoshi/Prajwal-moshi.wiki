@@ -1,5 +1,6 @@
 ###  What is a carbon footprint?
-Carbon footprint. A measure of the total amount of greenhouse gasses released into the atmosphere as a result of an individual’s, organisation’s, or nation’s actions. It’s usually  measured in tonnes of CO2e (carbon dioxide equivalent). 
+Carbon footprint. A measure of the total amount of greenhouse gasses released into the atmosphere as a result of an individual’s, organisation’s, or nation’s actions. It’s usually  measured in tonnes of CO2e (carbon dioxide equivalent).
+ 
 How to reduce CO2 emissions in the chemical industry
 With rapidly rising CO2 emissions over the past years, increasing public awareness of climate change, and due to regulation and taxing of CO2 emissions, the chemical industry is facing challenges to achieve the aim of net-zero in 2050.
 
